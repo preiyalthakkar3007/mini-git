@@ -1,0 +1,3 @@
+.mini-git/
+__pycache__/
+*.pyc
